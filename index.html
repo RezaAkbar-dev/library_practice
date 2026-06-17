@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Book Library</h1>
+    </header>
+
+    <main>
+        <div class="info-section">
+            <h2>Book Catalog</h2>
+            <p>Manage Your Books in a Simple Way</p>
+        </div>
+
+        <div class="add-book-section">
+            <h2>Add New Book</h2>
+
+            <form action="*" method="POST" class="add-book-form">
+                <label for="title">Title</label>
+                <label for="author">Author</label>
+                <label for="pages">Pages</label>
+                <label for="status">Status</label>
+
+                <input type="text" id="title" name="title" placeholder="Detektif Conan" required>
+                <input type="text" id="author"name="author" placeholder="Bang Toyib" required>
+                <input type="number" min="1" id="pages" name="pages" placeholder="69" required>
+                <select name="status" id="status">
+                    <option value="completed">Complete</option>
+                    <option value="reading">Reading</option>
+                    <option value="unread">Unread</option>
+                </select>
+
+                <div class="button-container">
+                    <button type="reset" class="clear-button">Reset</button>
+                    <button type="submit" class="add-button">Add Book</button>
+                </div> 
+            </form>
+        </div>
+
+        <div class="book-list-section">
+            <div class="heading">
+                <h2>Book List</h2>
+                <p class="total-books">Total Books: <span>0</span></p>
+            </div>
+            
+            <p class="empty-list">No Book Added yet, please add a new book to input</p>
+
+            <div class="book-list"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Book Library. All rights reserved.</p>
+    </footer>
+</body>
+</html>
